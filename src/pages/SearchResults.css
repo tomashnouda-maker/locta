@@ -1,0 +1,167 @@
+.search-page {
+  padding-top: 16px;
+}
+
+.search-page-header {
+  margin-bottom: 24px;
+}
+
+.search-page-header h1 {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.search-page-header p {
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+.search-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.filter-toggle {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  background: var(--white);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.search-filters {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 80px;
+}
+
+.filters-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.filters-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.close-filters {
+  display: none;
+  background: transparent;
+  font-size: 18px;
+  color: var(--text-light);
+}
+
+.filter-group {
+  margin-bottom: 16px;
+}
+
+.filter-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.filter-group select,
+.filter-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 13px;
+}
+
+.search-filter-input {
+  display: flex;
+  align-items: center;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0 10px;
+}
+
+.search-filter-input input {
+  border: none;
+  padding: 10px 8px;
+}
+
+.search-filter-input svg {
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+.price-range {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.price-range input {
+  flex: 1;
+  min-width: 0;
+}
+
+.price-range span {
+  color: var(--text-light);
+}
+
+.filter-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.filter-actions .btn {
+  flex: 1;
+  font-size: 13px;
+  padding: 8px;
+}
+
+.empty-icon {
+  font-size: 48px;
+  color: var(--border);
+  margin-bottom: 16px;
+}
+
+.empty-state h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 900px) {
+  .search-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-toggle {
+    display: flex;
+  }
+
+  .search-filters {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    border-radius: 0;
+    overflow-y: auto;
+  }
+
+  .search-filters.show {
+    display: block;
+  }
+
+  .close-filters {
+    display: block;
+  }
+}

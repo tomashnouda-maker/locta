@@ -1,0 +1,25 @@
+.favorites-page {
+  padding-top: 20px;
+}
+
+.favorites-header {
+  margin-bottom: 24px;
+}
+
+.favorites-header h1 {
+  font-size: 24px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fav-icon {
+  color: var(--danger);
+}
+
+.favorites-header p {
+  color: var(--text-light);
+  font-size: 14px;
+  margin-top: 4px;
+}
